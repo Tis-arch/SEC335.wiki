@@ -4,4 +4,6 @@ Welcome to the wiki for Ethical Hacking and Pentesting, otherwise known as SEC33
 
 ## Course Notes
 [Passive Recon](https://github.com/Tis-arch/SEC335/wiki/Passive-Recon)
+[Host Discovery](https://github.com/Tis-arch/SEC335/wiki/Activity-2.1:-Host-Discovery)
 ## Weekly Reflections
+[Lab 2.1]()
