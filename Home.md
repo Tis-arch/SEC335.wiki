@@ -7,7 +7,9 @@ Welcome to the wiki for Ethical Hacking and Pentesting, otherwise known as SEC33
 
 [Host Discovery](https://github.com/Tis-arch/SEC335/wiki/Activity-2.1:-Host-Discovery)
 
-[Port Scanning]()
+[Port Scanning](https://github.com/Tis-arch/SEC335/wiki/Lab-2:-Port-Scanning)
 
 ## Weekly Reflections
-[Lab 2.1](https://github.com/Tis-arch/SEC335/wiki/Activity-2.1-Reflection)
+[2.1](https://github.com/Tis-arch/SEC335/wiki/Activity-2.1-Reflection)
+
+[2.2]()
