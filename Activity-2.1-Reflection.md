@@ -1,0 +1,1 @@
+I'm not the most skilled with bash, so I needed some help with working with it from a friend for this one. Otherwise, it was pretty smooth. Saving things to a text file is super useful, though I need to keep note of having directories for everything.
