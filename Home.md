@@ -12,4 +12,4 @@ Welcome to the wiki for Ethical Hacking and Pentesting, otherwise known as SEC33
 ## Weekly Reflections
 [2.1](https://github.com/Tis-arch/SEC335/wiki/Activity-2.1-Reflection)
 
-[2.2]()
+[2.2](https://github.com/Tis-arch/SEC335/wiki/Lab-2.2-Reflection)
