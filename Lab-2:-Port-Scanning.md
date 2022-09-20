@@ -6,8 +6,10 @@ This lab involved us messing with a Windows 10 machine with open ports with Kali
 
 Early on, we were tasked with enabling RDP on the windows machine. This can be found via a GUI, but we're spicy, so we're gonna use PowerShell.
 
-```Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0
-Enable-NetFirewallRule -DisplayGroup "Remote Desktop"```
+```
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+```
 
 These two lines shoved into PS will open our machine to connections, and enable RDP through any walls on the machine's end. 
 
