@@ -1,0 +1,1 @@
+I personally wish we went more into how the zone transfers worked. Either I missed something or we kinda skipped a step on how that would go down in a real environment. Otherwise, I felt myself getting better with bash and all that, was a load of fun and seeing all those records just made me feel like a wizard. Those highs are what I live for, in this industry.
