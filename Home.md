@@ -9,7 +9,11 @@ Welcome to the wiki for Ethical Hacking and Pentesting, otherwise known as SEC33
 
 [Port Scanning](https://github.com/Tis-arch/SEC335/wiki/Lab-2:-Port-Scanning)
 
+[DNS Enumeration](https://github.com/Tis-arch/SEC335/wiki/DNS-Enumeration)
+
 ## Weekly Reflections
 [2.1](https://github.com/Tis-arch/SEC335/wiki/Activity-2.1-Reflection)
 
 [2.2](https://github.com/Tis-arch/SEC335/wiki/Lab-2.2-Reflection)
+
+[3.1](https://github.com/Tis-arch/SEC335/wiki/Activity-3.1-Reflection)
