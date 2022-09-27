@@ -11,9 +11,13 @@ Welcome to the wiki for Ethical Hacking and Pentesting, otherwise known as SEC33
 
 [DNS Enumeration](https://github.com/Tis-arch/SEC335/wiki/DNS-Enumeration)
 
+[Cupcake Activity](https://github.com/Tis-arch/SEC335/wiki/Activity-4.1)
+
 ## Weekly Reflections
 [2.1](https://github.com/Tis-arch/SEC335/wiki/Activity-2.1-Reflection)
 
 [2.2](https://github.com/Tis-arch/SEC335/wiki/Lab-2.2-Reflection)
 
 [3.1](https://github.com/Tis-arch/SEC335/wiki/Activity-3.1-Reflection)
+
+[4.1](https://github.com/Tis-arch/SEC335/wiki/Activity-4.1-Reflection)
