@@ -13,6 +13,10 @@ Welcome to the wiki for Ethical Hacking and Pentesting, otherwise known as SEC33
 
 [Cupcake Activity](https://github.com/Tis-arch/SEC335/wiki/Activity-4.1)
 
+[Quick Single User Hack: Debian](https://github.com/Tis-arch/SEC335/wiki/Quick-Single-User-Hack:-Debian)
+
+[Password Guessing](https://github.com/Tis-arch/SEC335/wiki/Lab-5.1:-Password-Guessing)
+
 ## Weekly Reflections
 [2.1](https://github.com/Tis-arch/SEC335/wiki/Activity-2.1-Reflection)
 
