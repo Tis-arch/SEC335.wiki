@@ -1,0 +1,1 @@
+Honestly this lab was kind of a cakewalk once I got the syntax down. Decoding shadow was definitely the hardest part, and the programs we used were pretty dang slow, even on our machine built for running the programs faster.
