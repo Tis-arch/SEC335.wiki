@@ -34,8 +34,11 @@ Our password came out to be Moira2Featon6. Port 22 is open, so we can use SSH, a
 ## Flags
 
 User: "3eb419b6-813d-4fcf-995e-b0b960c83457"
+![image](https://user-images.githubusercontent.com/71024428/201505508-2711aff0-c1bb-4c38-afe8-71f435b23654.png)
+
 
 Root: "a7ce6b81-8c2b-4b67-931b-838d6e88cd95"
+![image](https://user-images.githubusercontent.com/71024428/201505533-fe79df0f-9646-4845-a518-8e8ad12a174e.png)
 
 ## How The Admin Could Have Done Better
 
