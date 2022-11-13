@@ -48,3 +48,10 @@ Closing SSH and RDP is a start. The hash had no salt on it, though that wouldn't
 
 This was a fun lab! My only real hiccups were with finding the exploit itself but that didn't take too long. That and resolving the site, but a bit of reading into the error message I got lead me directly to the answer.
 
+
+
+
+
+
+
+no i didn't delete user flag
